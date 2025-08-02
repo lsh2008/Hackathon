@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "962670578488",
+    "project_id": "act-hackaton",
+    "storage_bucket": "act-hackaton.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:962670578488:android:706606d1db76c65a8dcfcd",
+        "android_client_info": {
+          "package_name": "com.pioneer.ackathon"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8AU033MB7P_N8at-MboDC4m2OqUwBF9g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
